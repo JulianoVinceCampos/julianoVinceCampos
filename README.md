@@ -47,6 +47,16 @@ A decisão usa não inferioridade com o score de Tango. Na calibração, a aprov
 <img src="https://img.shields.io/github/last-commit/JulianoVinceCampos/llm-eval-gate?style=flat-square&labelColor=0D1117&label=%C3%BAltimo%20commit" alt="Data do ultimo commit no llm-eval-gate" />
 <img src="https://img.shields.io/github/commit-activity/y/JulianoVinceCampos/llm-eval-gate?style=flat-square&labelColor=0D1117&label=commits%2Fano" alt="Commits por ano no repositorio llm-eval-gate" />
 
+### [shomer-gate](https://github.com/JulianoVinceCampos/shomer-gate)
+
+Porteiro de guardrail para tráfego de LLM. Todo prompt que chega é texto não confiável, e o shomer-gate decide o que fazer com cada um antes de qualquer modelo ser chamado. Baseline determinístico de regras, veredito em três estados (permite, revisa ou bloqueia) e cada decisão nomeia a regra que disparou e o trecho exato que casou. Toda decisão é selada num ledger encadeado por HMAC, à prova de adulteração.
+
+Sobre o ground truth plantado, recall de 100% e zero falso positivo em 42 prompts rotulados, com veredito em menos de um milissegundo e sem chamar modelo. Console com editor de cenário, métricas ao vivo e ledger, com **[demo no ar](https://julianovincecampos.github.io/shomer-gate/)** rodando no próprio navegador, sem dependência de runtime no motor.
+
+<a href="https://github.com/JulianoVinceCampos/shomer-gate/actions"><img src="https://img.shields.io/github/actions/workflow/status/JulianoVinceCampos/shomer-gate/ci.yml?style=flat-square&labelColor=0D1117&label=CI" alt="Status do pipeline de integracao continua do shomer-gate" /></a>
+<img src="https://img.shields.io/github/last-commit/JulianoVinceCampos/shomer-gate?style=flat-square&labelColor=0D1117&label=%C3%BAltimo%20commit" alt="Data do ultimo commit no shomer-gate" />
+<img src="https://img.shields.io/github/commit-activity/y/JulianoVinceCampos/shomer-gate?style=flat-square&labelColor=0D1117&label=commits%2Fano" alt="Commits por ano no repositorio shomer-gate" />
+
 ### [postmortem-miner](https://github.com/JulianoVinceCampos/postmortem-miner)
 
 Histórico de incidente virando decisão de triagem. Minera padrão recorrente em postmortem e devolve a árvore de decisão que um plantonista usa às 3h da manhã. Baseline determinístico primeiro, modelo depois, e só se a medição mostrar ganho.
