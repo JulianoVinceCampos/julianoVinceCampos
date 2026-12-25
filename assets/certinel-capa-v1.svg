@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 226" width="1040" height="226" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Certinel: laboratório de certificados X.509</title>
+  <desc id="descricao">Uma credencial em tons de menta e cobre, com selo gravado, acompanha o nome do projeto.</desc>
+  <defs>
+    <linearGradient id="fundo" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#10292b"/><stop offset=".65" stop-color="#173635"/><stop offset="1" stop-color="#242f2b"/></linearGradient>
+    <linearGradient id="folha" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c0dac5"/><stop offset=".33" stop-color="#dce8cf"/><stop offset=".54" stop-color="#a3beac"/><stop offset=".72" stop-color="#e1e9c9"/><stop offset="1" stop-color="#ba9d78"/></linearGradient>
+    <linearGradient id="cobre" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6d9a9"/><stop offset=".37" stop-color="#be885f"/><stop offset=".57" stop-color="#ecd1a5"/><stop offset="1" stop-color="#a57254"/></linearGradient>
+    <pattern id="grade" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0v22" fill="none" stroke="#708f7f" stroke-width=".7"/></pattern>
+    <pattern id="linhas" width="36" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-17)"><path d="M-9 4q9-8 18 0t18 0t18 0m-54 0q9 8 18 0t18 0t18 0" fill="none" stroke="#426b5b" stroke-width=".8"/></pattern>
+    <clipPath id="recorte"><rect x="0" y="0" width="338" height="172" rx="12"/></clipPath>
+  </defs>
+  <rect width="1040" height="226" rx="16" fill="url(#fundo)"/>
+  <path d="M558 0h466q16 0 16 16v194q0 16-16 16H558Z" fill="url(#grade)" opacity=".25"/>
+  <path d="M49 37h33" stroke="#e2b68e" stroke-width="2"/>
+  <text x="96" y="42" font-family="ui-monospace,Consolas,monospace" font-size="15" letter-spacing="2.7" fill="#efd2b1">LABORATÓRIO X.509</text>
+  <text x="45" y="134" font-family="Georgia,serif" font-size="88" font-weight="bold" fill="#d5f6df">Certinel</text>
+  <text x="50" y="177" font-family="system-ui,Arial,sans-serif" font-size="25" fill="#e4ece4">Validade de certificados</text>
+  <path d="M563 34h17m-17 0v12m432 145v-12m0 12h-17" fill="none" stroke="#a7c3ad" stroke-width="1.1"/>
+  <g transform="translate(606 25) rotate(-5 169 86)">
+    <rect x="2" y="9" width="338" height="172" rx="12" fill="#081c1d" opacity=".85"/>
+    <rect y="3" width="338" height="172" rx="12" fill="#829786"/>
+    <rect width="338" height="172" rx="12" fill="url(#folha)" stroke="#e5ecd8"/>
+    <g clip-path="url(#recorte)"><path d="M150 124c50-37 46-65 100-105h120v109Z" fill="url(#linhas)"/></g>
+    <path d="m10 20 10-10h298l10 10v132l-10 10H20l-10-10Z" fill="none" stroke="#426554"/>
+    <path d="M23 43h292M23 125h292" stroke="#5b7564" stroke-width=".9"/>
+    <g fill="#1e493d"><text x="23" y="34" font-family="ui-monospace,Consolas,monospace" font-size="12" letter-spacing="2">CERTINEL</text><text x="21" y="104" font-family="Georgia,serif" font-size="58">X.509</text><text x="23" y="148" font-family="ui-monospace,Consolas,monospace" font-size="12" letter-spacing="1.7">AMOSTRA DE LABORATÓRIO</text></g>
+    <g transform="translate(258 84)"><circle cy="2" r="39" fill="#416554"/><circle r="39" fill="url(#cobre)" stroke="#6b765e"/><circle r="34.5" fill="#254b40" stroke="#ead7a7"/>
+      <g fill="none" stroke="#d9deb7" stroke-width=".85"><ellipse rx="31" ry="14"/><ellipse rx="31" ry="14" transform="rotate(30)"/><ellipse rx="31" ry="14" transform="rotate(60)"/><ellipse rx="31" ry="14" transform="rotate(90)"/><ellipse rx="31" ry="14" transform="rotate(120)"/><ellipse rx="31" ry="14" transform="rotate(150)"/></g>
+      <circle r="18" fill="#204239" stroke="url(#cobre)" stroke-width="3"/>
+      <path d="m-10-5 10-6 9 5-5 3-4-2-5 3v5l5 3 4-2 5 3-9 5-10-6Z" fill="#f0d1a1"/>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="1038.5" height="224.5" rx="15" fill="none" stroke="#637e70"/>
+</svg>
