@@ -7,6 +7,14 @@ Arquitetura, segurança e confiabilidade em fintech e banking sob regulação. 2
 <a href="https://julianovincedecampos.com/"><img src="https://img.shields.io/badge/Bio-julianovincedecampos.com-0D1117?style=for-the-badge" alt="Bio profissional de Juliano Vince de Campos" /></a>
 <a href="https://www.linkedin.com/in/julianovincecampos/"><img src="https://img.shields.io/badge/LinkedIn-julianovincecampos-0A66C2?style=for-the-badge" alt="LinkedIn de Juliano Vince de Campos, arquiteto de software e cibersegurança" /></a>
 
+[![Abrir o Certinel, laboratório de validade de certificados X.509](assets/certinel-capa-v1.svg)](https://julianovincecampos.github.io/certinel/)
+
+**Certinel.** Um certificado pode estar dentro da validade e ainda assim não abrir com a senha configurada. Na demonstração, o mesmo PFX tem dois resultados: com a senha correta, restam 45 dias; quando a leitura falha, a data fica desconhecida. Experimente mudar o prazo de aviso de 30 para 60 dias e veja o certificado legível passar de **em dia** para **alerta**.
+
+Para verificar material próprio, a CLI lê o arquivo na sua máquina e confere se a chave corresponde ao certificado. O site não recebe o arquivo nem a senha.
+
+**[Experimentar no navegador](https://julianovincecampos.github.io/certinel/)** · [Código e diagramas](https://github.com/JulianoVinceCampos/certinel)
+
 <table>
 <tr>
 <td width="30%" valign="top">
