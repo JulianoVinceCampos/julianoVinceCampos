@@ -23,14 +23,14 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/JulianoVinceCampos/llm-eval-gate /tmp/llm-eval-gate
           cd /tmp/llm-eval-gate
-          PYTHONPATH=/tmp/llm-eval-gate/src nohup python -m llm_eval_gate serve > /tmp/llm.log 2>&1 &
+          PYTHONPATH=/tmp/llm-eval-gate/src nohup python -c 'from llm_eval_gate.cli import main; main()' serve > /tmp/llm.log 2>&1 &
           for i in $(seq 1 30); do curl -sf http://127.0.0.1:8765/ > /dev/null && break; sleep 2; done
           curl -s -o /dev/null -w 'llm-eval-gate local: HTTP %{http_code}\n' http://127.0.0.1:8765/ || true
           cat /tmp/llm.log || true
       - name: Capturar telas
         run: |
           cat > /tmp/capturar.py <<'PY'
-          import json, os
+          import json, os, re
           from playwright.sync_api import sync_playwright
           from PIL import Image
           targets = [
@@ -39,7 +39,7 @@ jobs:
               ('postmortem-miner', 'https://postmortem-miner.onrender.com/', 'demo', 'demo'),
               ('shomer-oncall', 'https://julianovincecampos.github.io/shomer-oncall/', None, None),
               ('iam-governance-lab-web', 'https://iam-governance-lab-web.onrender.com/', 'demo', 'demo-2026'),
-              ('observability-governance-lab', 'https://observability-governance-lab.onrender.com/', None, None),
+              ('observability-governance-lab', 'https://observability-governance-lab.onrender.com/', 'juliano', None),
           ]
           results = {}
           os.makedirs('assets', exist_ok=True)
@@ -65,18 +65,31 @@ jobs:
                               usr = page.locator("input[type='text']:visible, input[type='email']:visible, input:not([type]):visible").first
                               if usr.count() > 0:
                                   usr.fill(user)
+                          if pw:
                               pwd.fill(pw)
-                          btn = page.locator("button[type='submit']:visible, input[type='submit']:visible").first
+                          btn = page.locator('button:visible', has_text=re.compile(r'Entrar|Acessar|Login', re.I)).first
                           if btn.count() == 0:
-                              btn = page.locator('button:visible').first
-                          btn.click()
-                          try:
-                              page.wait_for_load_state('networkidle', timeout=60000)
-                          except Exception:
-                              pass
-                          page.wait_for_timeout(3500)
+                              btn = page.locator("button[type='submit']:visible, input[type='submit']:visible").first
+                          print(name, 'botao de login:', btn.count(), btn.inner_text() if btn.count() else '-')
+                          if btn.count() > 0:
+                              btn.click()
+                          else:
+                              pwd.press('Enter')
+                          for _ in range(12):
+                              page.wait_for_timeout(2500)
+                              if page.locator("input[type='password']:visible").count() == 0:
+                                  break
+                          if page.locator("input[type='password']:visible").count() > 0:
+                              print(name, 'apos clique:', page.url, page.locator('body').inner_text()[:400].replace('\n', ' | '))
+                              page.locator("input[type='password']:visible").first.press('Enter')
+                              page.wait_for_timeout(5000)
                       if page.locator("input[type='password']:visible").count() > 0:
-                          raise Exception('ainda na tela de login em ' + page.url)
+                          raise Exception('ainda na tela de login em ' + page.url + ' :: ' + page.locator('body').inner_text()[:300].replace('\n', ' | '))
+                      try:
+                          page.wait_for_load_state('networkidle', timeout=30000)
+                      except Exception:
+                          pass
+                      page.wait_for_timeout(4000)
                       text = page.locator('body').inner_text()[:300].replace('\n', ' | ')
                       path = 'assets/' + name + '-tela.png'
                       page.screenshot(path=path)
@@ -85,7 +98,7 @@ jobs:
                       results[name] = {'ok': True, 'url': page.url, 'title': page.title(), 'text': text, 'bytes': os.path.getsize(path)}
                       ctx.close()
                   except Exception as e:
-                      results[name] = {'ok': False, 'error': str(e)[:500]}
+                      results[name] = {'ok': False, 'error': str(e)[:600]}
                       print(name, 'ERRO', e)
               browser.close()
           print(json.dumps(results, ensure_ascii=False, indent=2))
