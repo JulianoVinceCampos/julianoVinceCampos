@@ -47,6 +47,8 @@ Commit assinado, histórico linear
 
 ### [llm-eval-gate](https://github.com/JulianoVinceCampos/llm-eval-gate)
 
+[![Tela do llm-eval-gate](assets/llm-eval-gate-tela.png)](https://github.com/JulianoVinceCampos/llm-eval-gate)
+
 Gate de CI que reprova o pull request quando a qualidade da saída de um LLM regride. O candidato é medido contra um baseline determinístico de regras, em splits sintéticos com resposta conhecida, e o veredito sai em três estados: passa, reprova ou inconclusivo, quando a amostra não sustenta conclusão.
 
 A decisão usa não inferioridade com o score de Tango. Na calibração, a aprovação indevida de uma regressão do tamanho da margem ficou em 5,8%, contra 32,5% do bootstrap percentil. As regras acertam 100% no split do template e 47,3% no split difícil, que é o espaço que o modelo precisa provar que ocupa. 257 testes, zero dependência de runtime, e o PR roda em replay de cassette gravada, sem chamar modelo.
@@ -56,6 +58,9 @@ A decisão usa não inferioridade com o score de Tango. Na calibração, a aprov
 <img src="https://img.shields.io/github/commit-activity/y/JulianoVinceCampos/llm-eval-gate?style=flat-square&labelColor=0D1117&label=commits%2Fano" alt="Commits por ano no repositorio llm-eval-gate" />
 
 ### [shomer-gate](https://github.com/JulianoVinceCampos/shomer-gate)
+
+[![Tela do shomer-gate](assets/shomer-gate-tela.png)](https://julianovincecampos.github.io/shomer-gate/)
+
 
 Porteiro de guardrail para tráfego de LLM. Todo prompt que chega é texto não confiável, e o shomer-gate decide o que fazer com cada um antes de qualquer modelo ser chamado. Baseline determinístico de regras, veredito em três estados (permite, revisa ou bloqueia) e cada decisão nomeia a regra que disparou e o trecho exato que casou. Toda decisão é selada num ledger encadeado por HMAC, à prova de adulteração.
 
@@ -67,6 +72,9 @@ Sobre o ground truth plantado, recall de 100% e zero falso positivo em 42 prompt
 
 ### [postmortem-miner](https://github.com/JulianoVinceCampos/postmortem-miner)
 
+[![Tela do postmortem-miner](assets/postmortem-miner-tela.png)](https://postmortem-miner.onrender.com/)
+
+
 Histórico de incidente virando decisão de triagem. Minera padrão recorrente em postmortem e devolve a árvore de decisão que um plantonista usa às 3h da manhã. Baseline determinístico primeiro, modelo depois, e só se a medição mostrar ganho.
 
 Na base de referência, 8 padrões explicam 90% de 20 incidentes, com triagem em 15 ms e profundidade de árvore 4.
@@ -76,6 +84,9 @@ Na base de referência, 8 padrões explicam 90% de 20 incidentes, com triagem em
 <img src="https://img.shields.io/github/commit-activity/y/JulianoVinceCampos/postmortem-miner?style=flat-square&labelColor=0D1117&label=commits%2Fano" alt="Commits por ano no repositorio postmortem-miner" />
 
 ### [shomer-oncall](https://github.com/JulianoVinceCampos/shomer-oncall)
+
+[![Tela do shomer-oncall](assets/shomer-oncall-tela.png)](https://julianovincecampos.github.io/shomer-oncall/)
+
 
 Escala de plantão que respeita calendário hebraico sem penalizar ninguém. As fronteiras de turno saem de *zmanim* astronômicos calculados na hora, não de tabela chumbada. O allocator reparte carga ponderada entre quem observa e quem não, e prova a justiça com métrica.
 
@@ -87,6 +98,9 @@ Numa escala de 92 dias, índice de justiça de Jain 0,9998, spread de carga 1,0 
 
 ### [iam-governance-lab-web](https://github.com/JulianoVinceCampos/iam-governance-lab-web)
 
+[![Tela do iam-governance-lab-web](assets/iam-governance-lab-web-tela.png)](https://iam-governance-lab-web.onrender.com/)
+
+
 Governança de acesso que nomeia a procedência de cada achado. SoD, privilege reachability cross-account, ciclo JML e recertification sobre dataset sintético multi-conta. Cada violação diz quais dois entitlements colidem e qual cadeia de grupo os trouxe. Cada escalonamento imprime o caminho inteiro, aresta por aresta.
 
 No dataset sintético, 37 violações de SoD em 4 severidades, 12 caminhos de escalonamento cross-account e 9 alvos sensíveis alcançáveis. Dashboard interativo, editor de cenário e restore em um clique, com **[demo no ar](https://iam-governance-lab-web.onrender.com)**. CI com Semgrep, CodeQL e pip-audit.
@@ -96,6 +110,9 @@ No dataset sintético, 37 violações de SoD em 4 severidades, 12 caminhos de es
 <img src="https://img.shields.io/github/commit-activity/y/JulianoVinceCampos/iam-governance-lab-web?style=flat-square&labelColor=0D1117&label=commits%2Fano" alt="Commits por ano no repositorio iam-governance-lab-web" />
 
 ### [observability-governance-lab](https://github.com/JulianoVinceCampos/observability-governance-lab)
+
+[![Tela do observability-governance-lab](assets/observability-governance-lab-tela.png)](https://observability-governance-lab-v8yr.onrender.com/)
+
 
 Framework de governança virando controle executável. ITIL 4 e COBIT 2019 normalmente rendem documento de aderência. Aqui cada exigência é uma função pura que lê inventário de observabilidade e devolve verdict, com a evidência crua que sustentou a conclusão anexada.
 
