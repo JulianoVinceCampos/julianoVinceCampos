@@ -1,6 +1,6 @@
 # Juliano Vince de Campos
 
-**Staff / Principal Architect** &nbsp;·&nbsp; **Engineering Manager** &nbsp;·&nbsp; **Cibersegurança** &nbsp;·&nbsp; **AI Engineering**
+**Cibersegurança e IA aplicada em ambientes financeiros regulados** · **Operações, Service Desk e Infraestrutura (SRE)** · **Execução técnica e gestão**
 
 Arquitetura, segurança e confiabilidade em fintech e banking sob regulação. 20 anos em tecnologia, 9 deles em cibersegurança. O que está aqui roda com um comando, em máquina limpa, sem chave de API e sem conta em nuvem.
 
@@ -301,9 +301,9 @@ Não etapa, não checklist, não gate no fim da esteira. Quando ela só aparece 
 
 ## Trajetória
 
-**Hoje**, Engineering Staff, AI Engineering Lead, SRE e Cibersegurança na **Luby**. Fábrica de software com agentes de IA auditáveis, spec-driven development, guardrail por hook, MCP federando ferramentas, RAG e LLMOps. Threat modeling voltado a LLM: prompt injection, data leakage, exfiltração.
+**Hoje**, Gerente de Operações, Service Desk e Infraestrutura (SRE) na **CRDC | Central de Registros**, em ambiente financeiro regulado. Operação, confiabilidade, cibersegurança e IA aplicada com medição, gate e trilha de auditoria. Em paralelo, fundador e CTO da **Ohr AI**, em meio período, com automação de processos por agentes auditáveis.
 
-**Antes**: Creditas · Compass UOL · PicPay · PagoNxt (Santander) · Mercado Pago · Itaú Unibanco · Foursys · Soluti (Autoridade Certificadora).
+**Antes**: Luby · Creditas · Compass UOL · PicPay · PagoNxt (Santander) · Mercado Pago · Itaú Unibanco · Foursys · Soluti (Autoridade Certificadora).
 
 **Da camada física à governança.** Comecei em suporte N1, N2 e N3 em telecom, passei por gestão de infraestrutura on-premise, desenvolvimento backend, mobile Android e iOS, e entrei em cibersegurança numa Autoridade Certificadora, onde confiança, criptografia e conformidade *são* o produto. Camada por camada, do hardware ao código à governança. É daí que vem a leitura de ponta a ponta.
 
