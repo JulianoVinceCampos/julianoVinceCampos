@@ -34,12 +34,12 @@ jobs:
           from playwright.sync_api import sync_playwright
           from PIL import Image
           targets = [
-              ('llm-eval-gate', 'http://127.0.0.1:8000/', 'julianovincedecampos', 'demonstracao'),
+              ('llm-eval-gate', 'http://127.0.0.1:8000/', 'julianovincedecampos', 'llm-eval-gate'),
               ('shomer-gate', 'https://julianovincecampos.github.io/shomer-gate/', 'shomer', 'emet-2026'),
               ('postmortem-miner', 'https://postmortem-miner.onrender.com/', None, None),
               ('shomer-oncall', 'https://julianovincecampos.github.io/shomer-oncall/', None, None),
               ('iam-governance-lab-web', 'https://iam-governance-lab-web.onrender.com/', None, None),
-              ('observability-governance-lab', 'https://observability-governance-lab.onrender.com/', None, None),
+              ('observability-governance-lab', 'https://observability-governance-lab-v8yr.onrender.com/', None, None),
           ]
           results = {}
           os.makedirs('assets', exist_ok=True)
