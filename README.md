@@ -161,6 +161,7 @@ flowchart LR
 
 | Frente | Resultado |
 |---|---|
+| **Operações, Service Desk e Infraestrutura (SRE)**<br/><sub>CRDC</sub> | **Mais de R$ 1 milhão economizados por ano** no total da operação, incluindo **R$ 376 mil por ano** em oportunidades de FinOps identificadas por recurso em 29 contas AWS · mais de 15 sistemas próprios em produção · gerência atual com **23 pessoas** no total |
 | **Pagamentos** <br/><sub>PagoNxt / Santander</sub> | Sucesso transacional de **65% para 92%** em 8 meses · MTTR de **2h40 para 18 min** · falhas críticas **-60%** |
 | **Engenharia e DORA** <br/><sub>Luby</sub> | Cobertura de teste **0 para 82%** em 3 meses · lead time **14 dias para 2** · cycle time **5 dias para 8h** · change failure rate **25% para 5%** |
 | **IAM e IGA** <br/><sub>Creditas</sub> | **-45%** em acesso acima do necessário · provisionamento de dias para horas (**-60%**) · **-28%** em incidente de autenticação e permissão |
@@ -267,13 +268,15 @@ flowchart TD
   DIST --> STACK
   STACK --> MOB["Mobile nativo Android e iOS"]
 
-  GEST["Engenharia de gestão"] --> TIME["Time de 10 a 15 pessoas"]
+  GEST["Engenharia de gestão"] --> TIME["Times de 10 a 15 pessoas na gestão de engenharia"]
   GEST --> MET["OKR e DORA reportados a C-Level"]
   GEST --> PES["1:1, PDI e trilha de carreira"]
   GEST --> QUAL["Recrutamento e code review"]
 ```
 
 ---
+
+Na gerência atual da CRDC são 23 pessoas no total. Na experiência de gestão de engenharia, times de 10 a 15 pessoas.
 
 ## Como eu construo
 
@@ -318,7 +321,7 @@ Não etapa, não checklist, não gate no fim da esteira. Quando ela só aparece 
 
 ## Trajetória
 
-**Hoje**, Gerente de Operações, Service Desk e Infraestrutura (SRE) na **CRDC | Central de Registros**, em ambiente financeiro regulado. Operação, confiabilidade, cibersegurança e IA aplicada com medição, gate e trilha de auditoria. Em paralelo, fundador e CTO da **Ohr AI**, em meio período, com automação de processos por agentes auditáveis.
+**Hoje**, Gerente de Operações, Service Desk e Infraestrutura (SRE) na **CRDC | Central de Registros**, em ambiente financeiro regulado. Operação, confiabilidade, cibersegurança e IA aplicada com medição, gate e trilha de auditoria. Em paralelo, fundador e CTO da **Ohr AI**, em meio período, presente em mais de 20 empresas, com automação de processos por agentes auditáveis.
 
 **Antes**: Luby · Creditas · Compass UOL · PicPay · PagoNxt (Santander) · Mercado Pago · Itaú Unibanco · Foursys · Soluti (Autoridade Certificadora).
 
